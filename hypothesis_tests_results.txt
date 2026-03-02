@@ -1,0 +1,73 @@
+WEEK 7 – HYPOTHESIS TEST RESULTS
+Statistical Business Analysis
+
+Dataset Used: sales_data.csv
+Significance Level (α): 0.05
+
+--------------------------------------------------
+Hypothesis Test 1: High Quantity vs Low Quantity Sales
+--------------------------------------------------
+Test Type      : Independent t-test
+Null Hypothesis (H0):
+There is no significant difference in mean sales between
+high-quantity and low-quantity orders.
+
+Alternative Hypothesis (H1):
+High-quantity orders generate significantly higher sales
+than low-quantity orders.
+
+P-value        : 7.47e-12
+Decision       : Reject the null hypothesis
+Conclusion     : STATISTICALLY SIGNIFICANT
+
+Interpretation:
+High-quantity orders produce significantly higher total
+sales compared to low-quantity orders.
+
+--------------------------------------------------
+Hypothesis Test 2: Regional Sales Comparison
+--------------------------------------------------
+Test Type      : Independent t-test
+Null Hypothesis (H0):
+There is no significant difference in average sales
+between the selected regions.
+
+Alternative Hypothesis (H1):
+There is a significant difference in average sales
+between the selected regions.
+
+P-value        : 0.72
+Decision       : Fail to reject the null hypothesis
+Conclusion     : NOT STATISTICALLY SIGNIFICANT
+
+Interpretation:
+There is no statistically significant difference in average sales between the selected regions.
+
+--------------------------------------------------
+Hypothesis Test 3: Product-wise Sales Comparison
+--------------------------------------------------
+Test Type: One-way ANOVA
+Null Hypothesis (H0): There is no significant difference in average sales across different product categories.
+
+Alternative Hypothesis (H1): At least one product category has a significantly different average sales value.
+
+P-value : 0.093
+Decision : Fail to reject the null hypothesis
+Conclusion : NOT STATISTICALLY SIGNIFICANT
+
+Interpretation:
+Average sales do not differ significantly across product categories.
+
+--------------------------------------------------
+Summary of Results
+--------------------------------------------------
+• Quantity has a statistically significant impact on sales.
+• Regional differences in sales are not statistically significant.
+• Product-wise differences in average sales are not statistically significant.
+
+Overall Conclusion:
+Order quantity is the most important factor influencing total sales in the given dataset.
+
+--------------------------------------------------
+End of File
+--------------------------------------------------
